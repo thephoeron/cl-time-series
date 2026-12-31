@@ -1,0 +1,5 @@
+remote_theme: pages-themes/minimal@v0.2.0
+plugins:
+  - jekyll-remote-theme
+title: cl-time-series
+description: A planned portable time series data type for Common Lisp, with an exact time index, typed columns and a record of which values were observed.
